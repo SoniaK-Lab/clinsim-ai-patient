@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#102a43"/><meta name="description" content="کلین‌سیم AI؛ محیط تعاملی آموزش استدلال بالینی"/>
+<title>ClinSim AI | شبیه‌سازی بالینی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./src/styles.css"/><script type="module" src="./src/main.js"></script>
+</head>
+<body><div class="app-shell">
+<header class="topbar"><a class="brand" href="#" aria-label="خانه کلین‌سیم"><span class="brand-mark">C<span>+</span></span><span>ClinSim <b>AI</b><small>آزمایشگاه شبیه‌سازی بالینی</small></span></a><div class="topbar-right"><span class="live-dot"></span><span>محیط آموزشی تعاملی</span><span class="avatar">S</span></div></header>
+<main>
+<section class="intro"><div><p class="eyebrow">تمرین • بازاندیشی • پیشرفت</p><h1>مانند یک پزشک فکر کنید؛<br/><em>در محیطی امن یاد بگیرید.</em></h1><p class="intro-copy">یک سناریوی بیمار مجازی را مرحله‌به‌مرحله بررسی کنید، تصمیم بگیرید و درباره استدلال بالینی خود بازخورد آموزشی بگیرید.</p></div><div class="session-card"><span class="session-icon">✳</span><div><b>جلسه آموزشی</b><small>مبانی پزشکی داخلی</small></div><span class="session-status">آزمایشی</span></div></section>
+<div class="workspace"><section class="case-column">
+<div class="section-heading"><div><p class="eyebrow">سناریو ۰۰۱ · پزشکی داخلی</p><h2 id="case-title">بیمار با احساس ناراحتی قفسه سینه</h2></div><span class="difficulty">مقدماتی</span></div>
+<div class="library-bar"><label for="case-picker">انتخاب سناریو</label><select id="case-picker" aria-label="انتخاب سناریوی آموزشی"></select><span id="case-summary">یک سناریو را برای شروع انتخاب کنید.</span></div>
+<div class="patient-card"><div class="patient-icon">♙</div><div class="patient-info"><b id="patient-name">بیمار مجازی</b><span id="patient-meta">۵۲ سال · بزرگسال · سناریوی فرضی</span></div><span class="patient-tag">بیمار مجازی</span></div>
+<div class="case-panel"><div class="panel-label"><span class="panel-dot"></span> شرح حال اولیه</div><p id="presentation" class="presentation"></p><div class="divider"></div><div class="panel-label">اطلاعات در دسترس</div><div id="findings" class="findings"></div><button id="reveal-btn" class="secondary-button" type="button">＋ نمایش یافته بعدی</button></div>
+<section class="chat-panel" aria-labelledby="chat-title"><div class="chat-heading"><div><p class="eyebrow">شرح حال تعاملی</p><h3 id="chat-title">گفت‌وگو با بیمار مجازی</h3></div><span class="chat-online">● حالت آزمایشی؛ هوش مصنوعی هنوز متصل نیست</span></div><p class="chat-hint">سؤال را آزادانه بنویسید یا از پیشنهادها استفاده کنید. پاسخ‌ها بر اساس اطلاعات ازپیش‌تعریف‌شده هر سناریو هستند و ممکن است همه عبارت‌ها را تشخیص ندهند.</p><div id="chat-messages" class="chat-messages" aria-live="polite"></div><form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">سؤال از بیمار</label><input id="chat-input" maxlength="240" autocomplete="off" placeholder="مثلاً: این درد از چه زمانی شروع شده؟" required/><button type="submit">ارسال سؤال</button></form><div class="quick-questions"><span>پیشنهاد سؤال:</span><button type="button" data-question="علائم از چه زمانی شروع شد؟">زمان شروع</button><button type="button" data-question="چه علائم همراهی دارید؟">علائم همراه</button><button type="button" data-question="چه سابقه بیماری دارید؟">سابقه بیماری</button><button type="button" data-question="چه داروهایی مصرف می‌کنید؟">داروها</button><button type="button" data-question="آیا حساسیت دارویی دارید؟">حساسیت‌ها</button><button type="button" data-question="شدت درد یا علامت چقدر است؟">شدت علامت</button></div></section>
+<div class="decision-panel"><div class="decision-title"><div><p class="eyebrow">استدلال بالینی شما</p><h3>تشخیص کاری محتمل شما چیست؟</h3></div><span class="step-count">گام ۰۱ / ۰۲</span></div><div id="diagnosis-options" class="option-list" role="group" aria-label="گزینه‌های تشخیص کاری"></div>
+<div class="decision-title next-title"><div><p class="eyebrow">اقدام بعدی</p><h3>در این سناریوی آموزشی، قدم بعدی چیست؟</h3></div></div><div id="next-options" class="option-list" role="group" aria-label="گزینه‌های اقدام بعدی"></div>
+<button id="submit-btn" class="primary-button" type="button" disabled>ثبت تصمیم‌ها <span>←</span></button><p class="helper-text">برای دریافت بازخورد، در هر بخش یک گزینه انتخاب کنید.</p></div>
+</section>
+<aside class="sidebar"><div class="progress-card"><div class="progress-head"><span>پیشرفت شما</span><b id="progress-label">۰٪ تکمیل</b></div><div class="progress-track"><span id="progress-bar"></span></div><div class="progress-stats"><div><b id="revealed-count">۰</b><small>یافته‌های مشاهده‌شده</small></div><div><b id="decision-count">۰/۲</b><small>تصمیم‌های ثبت‌شده</small></div></div></div>
+<div class="objective-card"><div class="objective-icon">◎</div><p class="eyebrow">هدف یادگیری</p><h3>ساختن رویکرد اولیه ایمن</h3><p>تمرین شناسایی خطر، تنظیم تشخیص‌های افتراقی و اولویت‌بندی ارزیابی مناسب.</p></div>
+<div class="feedback-card"><p class="eyebrow">پرسش برای بازاندیشی</p><p>پرسیدن کدام سؤال تکمیلی از بیمار می‌تواند بیشترین تأثیر را بر ارزیابی شما بگذارد؟</p><span>لحظه‌ای مکث کنید و دلیل انتخاب خود را مرور کنید.</span></div>
+<div class="safety-note"><span>ⓘ</span><p><b>صرفاً شبیه‌سازی آموزشی</b><br/>محتوا فرضی است و برای تشخیص یا درمان واقعی کاربرد ندارد.</p></div></aside></div>
+<section id="feedback" class="feedback-result" hidden aria-live="polite"><div class="result-header"><span class="result-check">✓</span><div><p class="eyebrow">مرور سناریو</p><h2>بازخورد آموزشی شما</h2></div></div><div id="feedback-content"></div><button id="reset-btn" class="secondary-button" type="button">↻ شروع دوباره سناریو</button></section>
+</main><footer><span>CLINSIM AI · نمونه اولیه آموزش پزشکی</span><span>برای یادگیری طراحی شده است؛ پیش از استفاده بالینی نیازمند بازبینی متخصصان آموزشی است.</span></footer>
+</div></body></html>

@@ -1,0 +1,7 @@
+name = "clinsim-ai-patient"
+main = "worker/index.js"
+compatibility_date = "2026-12-20"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://soniak-lab.github.io"
